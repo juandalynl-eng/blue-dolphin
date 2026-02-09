@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Website</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <h2>Article Title</h2>
+            <p>This is the main content of your article.</p>
+        </article>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Learn more about who I am and what I do.</p>
+        </section>
+        <section id="projects">
+            <h2>Projects</h2>
+            <article>
+                <h3>Project One</h3>
+                <figure>
+                    <img src="project1.jpg" alt="Project One screenshot">
+                    <figcaption>A description of your first project and its key features.</figcaption>
+                </figure>
+            <style>
+                #projects {
+                    display: flex;
+                    flex-wrap: wrap;
+                    gap: 20px;
+                    padding: 20px;
+                }
+
+                #projects article {
+                    flex: 1;
+                    min-width: 250px;
+                    border: 1px solid #ddd;
+                    border-radius: 8px;
+                    overflow: hidden;
+                    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+                }
+
+                #projects figure {
+                    margin: 0;
+                    padding: 0;
+                }
+
+                #projects img {
+                    width: 100%;
+                    height: auto;
+                    display: block;
+                }
+
+                #projects figcaption {
+                    padding: 15px;
+                    font-size: 14px;
+                    color: #555;
+                }
+
+                #projects h3 {
+                    padding: 15px 15px 0 15px;
+                    margin: 0;
+                }
+            </style>
+            </article>
+            <article>
+                <h3>Project Two</h3>
+                <figure>
+                    <img src="project2.jpg" alt="Project Two screenshot">
+                    <figcaption>A description of your second project and its key features.</figcaption>
+                </figure>
+            </article>
+            <article>
+                <h3>Project Three</h3>
+                <figure>
+                    <img src="project3.jpg" alt="Project Three screenshot">
+                    <figcaption>A description of your third project and its key features.</figcaption>
+                </figure>
+            </article>
+        </section>
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>Python</li>
+                <li>Git & GitHub</li>
+                <li>Responsive Design</li>
+                <li>REST APIs</li>
+            </ul>
+        <style>
+            #skills ul {
+                list-style: none;
+                padding: 0;
+            }
+
+            #skills li {
+                padding-left: 30px;
+                margin-bottom: 10px;
+                position: relative;
+            }
+
+            #skills li::before {
+                content: "✓";
+                position: absolute;
+                left: 0;
+                color: #4CAF50;
+                font-weight: bold;
+                font-size: 18px;
+            }
+
+            #skills li:hover {
+                color: #4CAF50;
+            }
+
+            #skills li:hover::before {
+                content: "★";
+            }
+        </style>
+        </section>
+        <section id="contact">
+            <h2>Contact</h2>
+            <form>
+            <label for="firstName">First Name:</label>
+            <input type="text" id="firstName" name="firstName" required>
+            
+            <label for="lastName">Last Name:</label>
+            <input type="text" id="lastName" name="lastName" required>
+            
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required>
+            
+            <button type="submit">Submit</button>
+            </form>
+        <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const navLinks = document.querySelectorAll('nav a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', function(e) {
+                navLinks.forEach(l => l.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+    });
+</script>
+    <img src="project1.jpg" alt="Project One screenshot">
+    <img src="project2.jpg" alt="Project Two screenshot">
+    <img src="project3.jpg" alt="Project Three screenshot">
+    <meta name="description" content="Professional portfolio showcasing my web development projects, skills in HTML5, CSS3, JavaScript, React, Python, and more.">
+    <meta name="author" content="Your Name">
+    <script src="script.js"></script>
+
+    <footer>
+        <p>&copy; 2024 My Website. All rights reserved.</p>
+    </footer>
+</body>
+
+
+
